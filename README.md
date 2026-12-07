@@ -1,7 +1,7 @@
 # Exp3-Sobel-edge-detection-filter-using-CUDA-to-enhance-the-performance-of-image-processing-tasks.
 <h3>AIM:</h3>
 <h3>ENTER YOUR NAME</h3> Sumith M
-<h3>ENTER YOUR REGISTER NO</h3> 2122242302798
+<h3>ENTER YOUR REGISTER NO</h3> 212224230279
 <h3>EX. NO</h3> 3
 <h3>DATE</h3> 06/12/26
 <h1> <align=center> Sobel edge detection filter using CUDA </h3>
